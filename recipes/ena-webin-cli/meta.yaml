@@ -1,5 +1,5 @@
-{% set version = "9.0.0" %}
-{% set sha256 = "e89b29ff2876177e41fb773ec9ae938d7aa1607e1755815f652d6dfa668d9058" %}
+{% set version = "11.0.0" %}
+{% set sha256 = "2202cd76cda299c05ee831811c210c574f2fe7f53b28a2824ff2c3532aea48b8" %}
 
 package:
   name: ena-webin-cli

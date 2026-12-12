@@ -1,6 +1,6 @@
 {% set name = "StemCNV-check" %}
-{% set version = "0.5.4" %}
-{% set sha256 = "4b0d12178b5dd4990d20a8593d36085f758d5fa03cab91f164b215a3006a7538" %}
+{% set version = "1.0.1" %}
+{% set sha256 = "8bf8a192b99bbc4a0501f840e2d6d6ad4adffbcf19894668c14d367513aa7c09" %}
 
 package:
   name: {{ name|lower }}
@@ -55,4 +55,4 @@ about:
   license_family: MIT
   license_file: LICENSE
   dev_url: "https://github.com/bihealth/StemCNV-check"
-  doc_url: "https://github.com/bihealth/StemCNV-check/blob/v{{ version }}/README.md"
+  doc_url: "https://stemcnv-check.readthedocs.io"

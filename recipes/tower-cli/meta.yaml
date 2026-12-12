@@ -1,6 +1,6 @@
 {% set name = "tw"%}
-{% set version = "0.14.0" %}
-{% set sha256 = "ea008a83e2d3ed62afec8155678acb730d4c488d5ea88e952332023ab6026983" %}
+{% set version = "0.43.1" %}
+{% set sha256 = "e3248a9c5a0277392705cf49f9447435a572d81d77441e2754d31c3874b461fd" %}
 
 package:
   name: tower-cli

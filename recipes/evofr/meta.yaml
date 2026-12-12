@@ -1,5 +1,5 @@
 {% set name = "evofr" %}
-{% set version = "0.1.27" %}
+{% set version = "0.3.0" %}
 
 package:
   name: {{ name }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/evofr-{{ version }}.tar.gz
-  sha256: 34529ce71c4e89f3e40511be1584af161964c2fe56af6d4fc16338419c7c2083
+  sha256: 2be69dc833b3bc2a9c54f2bba7bac1fc5b989352a3d999d750f09d62ac3c88fe
 
 build:
   number: 0
@@ -25,18 +25,21 @@ requirements:
     - poetry-core
   run:
     - python >=3.9
-    - numpy >=1.22.4,<2.0.0
-    - pandas >=1.4.2,<2.0.0
+    - numpy >=1.22.4
+    - pandas >=1.4.2
     - jax >=0.4.14,<0.5.0
     - jaxlib >=0.4.1,<0.5.0
     - numpyro >=0.13.2,<0.14.0
     - blackjax >=0.9.6,<0.10.0
     - matplotlib-base >=3.9,<4
     - seaborn-base >=0.13.2,<0.14.0
+    - pyyaml >=5,<7
 
 test:
   imports:
     - evofr
+  commands:
+    - evofr --help
 
 about:
   home: "https://github.com/blab/evofr"
@@ -53,5 +56,4 @@ extra:
     - huddlej
     - joverlee521
     - marlinfiggins
-    - tsibley
     - victorlin

@@ -1,4 +1,4 @@
-{% set version = "0.7.1" %}
+{% set version = "0.14.0" %}
 {% set name = "fibertools-rs" %}
 {% set build_number = "0" %}
 
@@ -8,7 +8,7 @@ package:
   
 source:  
   url: https://github.com/fiberseq/fibertools-rs/archive/v{{ version }}.tar.gz
-  sha256: cbb6246b92b79d0cd875862fc45e9421837530bb78248229bcb4a708a47cbb01
+  sha256: 4788ce74bc11bc0efa920e9907f55f94fb73e9cdd3bf2e50c5fecbc839d49bbf
 
 build:
   run_exports:
@@ -20,6 +20,7 @@ requirements:
     - {{ compiler('c') }}
     - {{ compiler('cxx') }}
     - {{ compiler('rust') }}
+    - {{ stdlib('c') }}
     - cargo-bundle-licenses
     - make
     - cmake

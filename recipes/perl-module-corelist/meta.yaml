@@ -1,6 +1,6 @@
 {% set name = "perl-module-corelist" %}
-{% set version = "5.20250803" %}
-{% set sha256 = "638042852edefb3bb819122bcf985253ec10af86dd1b57fd4cd6a4a9518f7488" %}
+{% set version = "5.20261119" %}
+{% set sha256 = "779df9a71954d95e21a3d990ecf84d0a2e477d019a5eb431ff3ce089aa963a7b" %}
 
 package:
   name: {{ name }}
